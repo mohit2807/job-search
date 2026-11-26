@@ -1,0 +1,7 @@
+{
+  "languages": {"Python": ["python"], "C++": ["c++"], "C#": ["c#", "c sharp"], "C": ["c"], "R": ["r"], "Go": ["golang", "go"], "Java": ["java"], "JavaScript": ["javascript", "js"], "TypeScript": ["typescript"], "SQL": ["sql"], "PHP": ["php"], "Ruby": ["ruby"], "Swift": ["swift"]},
+  "frameworks": {"React": ["react", "react.js", "reactjs"], "Express": ["express", "express.js", "expressjs"], "Node.js": ["node.js", "nodejs"], "Angular": ["angular", "angularjs"], "Flask": ["flask"], "Django": ["django"], "Spring": ["spring boot", "spring"], "Pandas": ["pandas"], "NumPy": ["numpy"], "scikit-learn": ["scikit-learn", "sklearn"], "TensorFlow": ["tensorflow"]},
+  "databases": {"MySQL": ["mysql"], "PostgreSQL": ["postgresql", "postgres"], "MongoDB": ["mongodb"], "Redis": ["redis"], "SQLite": ["sqlite"]},
+  "tools": {"AWS": ["aws", "amazon web services"], "Azure": ["azure"], "GCP": ["gcp", "google cloud"], "Docker": ["docker"], "Kubernetes": ["kubernetes", "k8s"], "Git": ["git"], "Linux": ["linux"], "Excel": ["excel", "microsoft excel"], "Power BI": ["power bi", "powerbi"], "Tableau": ["tableau"]},
+  "technical": {"Machine Learning": ["machine learning"], "Deep Learning": ["deep learning"], "NLP": ["natural language processing", "nlp"], "Data Analysis": ["data analysis", "data analytics"], "REST API": ["rest api", "restful"], "HTML": ["html", "html5"], "CSS": ["css", "css3"], "Accounting": ["accounting"], "Recruitment": ["recruitment", "recruiting"], "Project Management": ["project management"], "Sales": ["sales"], "Customer Service": ["customer service"]}
+}

@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
+frontend/dist/
+frontend/.angular/
+data/*
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+*.db
+.pytest_cache/

@@ -1,0 +1,129 @@
+P0 [Normal] PROJECT TITLE SHOULD BE IN UPPERCase LETTERS & TIMES NEW ROMAN 
+P1 [Normal] A MINI-PROJECT REPORT (CSET312)
+P2 [Normal] BY
+P5 [Normal] STUDENT1 NAME (E23CSEXXXX)
+P6 [Normal] STUDENT2 NAME (E23CSEXXXX)
+P7 [Normal] STUDENT3 NAME (E23CSEXXXX)
+P14 [Normal] SUBMITTED TO
+P16 [Normal] SCHOOL OF COMPUTER SCIENCE ENGINEERING AND TECHNOLOGY, BENNETT UNIVERSITY
+P17 [Normal] GREATER NOIDA, 201310, UTTAR PRADESH, INDIA
+P19 [Normal] 	Dec 2026
+P21 [Heading 1] DECLARATION
+P23 [Body Double Space 0.5 First Line] I/We hereby declare that the work which is being presented in the report entitled “Project Title”, is an authentic record of my/our own work carried out during the period from August 2025 to December 2025 at School of Computer Science and Engineering and Technology, Bennett University Greater Noida.
+P24 [Body Double Space 0.5 First Line] The matters and the results presented in this report has not been submitted by me/us for the award of any other degree elsewhere.
+P27 [Body Double Space 0.5 First Line] Signature of Candidate
+P29 [Body Double Space 0.5 First Line]  Student Name1
+P30 [Body Double Space 0.5 First Line] (Enroll. No. E22CSEXXX)
+P31 [Body Double Space 0.5 First Line] Student Name2
+P32 [Body Double Space 0.5 First Line] (Enroll. No. E22CSEXXX)
+P33 [Body Double Space 0.5 First Line] Student Name3
+P34 [Body Double Space 0.5 First Line] (Enroll. No. E22CSEXXX)
+P40 [Heading 1]  ACKNOWLEDGEMENT
+P42 [Normal] I/We would like to take this opportunity to express my/our deepest gratitude to my/our mentor, Dr. IJKL (Provide correct name & designation) for guiding, supporting, and helping me/us in every possible way. I/we was/were extremely fortunate to have him as my/our mentor as he provided insightful solutions to problems faced by me/us thus contributing immensely towards the completion of this capstone project. I/We would also like to express my/our deepest gratitude to VC, DEAN, HOD, faculty members and friends who helped me/us in successful completion of this capstone project. Any other name you can mentioned here. 
+P45 [Body Double Space 0.5 First Line] Signature of Candidate
+P47 [Body Double Space 0.5 First Line]  Name of Teammate1
+P48 [Body Double Space 0.5 First Line] (Enroll. No. E17CSEUXXXX)
+P50 [Body Double Space 0.5 First Line] Name of Teammate2
+P51 [Body Double Space 0.5 First Line] (Enroll. No. E17CSEUXXXX)
+P65 [Normal] TABLE OF CONTENTS
+P66 [Body Double Space 0.5 First Line] <<Right click on the heading and click update flied. Your heading will be pulled here. Same goes with all the table of content in the subsequent pages>>
+P67 [toc 1] LIST OF TABLES	vi
+P68 [toc 1] LIST OF FIGURES	vii
+P69 [toc 1] LIST OF ABBREVIATIONS	viii
+P70 [toc 1] ABSTRACT	viii
+P71 [toc 1] 1. INTRODUCTION	1
+P72 [toc 2] 1.1. Problem Statement	1
+P73 [toc 1] 2. BACKGROUND RESEARCH	2
+P74 [toc 2] 2.1. Objectives	2
+P75 [toc 2] 2.2. Literature Review	2
+P76 [toc 1] 3. METHODOLOGY	3
+P77 [toc 2] 3.1. Proposed System Overview	3
+P78 [toc 2] 3.2. Users and Roles	3
+P79 [toc 2] 3.3. Detailed Workflow	3
+P80 [toc 2] 3.4. Design Diagrams	3
+P81 [toc 3] 3.4.1. Use-case Diagrams	4
+P82 [toc 3] 3.4.2. Class Diagrams	4
+P83 [toc 3] 3.4.3. ER Diagrams	4
+P84 [toc 2] 3.5. User Interface	4
+P85 [toc 3] 3.5.1. User Description and Mockup	4
+P86 [toc 2] 3.6. System Implementation	4
+P87 [toc 3] 3.6.1. Algorithms/ Pseudo Code	4
+P88 [toc 3] 3.6.2. Source Code with Documentation	4
+P89 [toc 1] 4. CONCLUSION	4
+P90 [toc 2] 4.1. Goals/ Vision	4
+P91 [toc 2] 4.2. Delivered Solution	4
+P92 [toc 2] <<Describe the final, fully functional software product>>	4
+P93 [toc 2] 4.3. Remaining Work	4
+P94 [toc 1] 5. REFERENCES	4
+P96 [GS - Major Heading] LIST OF TABLES
+P97 [Normal] Table                                                                                                                                          Page
+P98 [table of figures] Table 1: Goal and Objectives	2
+P99 [table of figures] Table 2: Sample 4	3
+P101 [GS - Major Heading] LIST OF FIGURES
+P102 [Body Double Space 0.5 First Line] <<to insert caption for tables and figures, click on references on the top menu, under captions section à click insert caption à choose label as table>>
+P104 [Normal] Figure	Page
+P105 [Normal] Figure 1: Sample use-case diagram............................................................................................9
+P106 [Normal] Figure 2: Sample use-case diagram............................................................................................11
+P113 [Normal] LIST OF ABBREVIATIONS
+P114 [List Entry] Abbreviation                                                  Explanation of the Abbreviation
+P115 [Normal] SRS						Software Requirement Specification	
+P116 [Normal] CSP						Cloud Service Provider
+P117 [Normal] DNS                                                                Domain Name System
+P118 [Normal] IAM                                                                Identity and Access Management
+P138 [GS - Major Heading] ABSTRACT
+P139 [Abstract] Abstracts must use 250 words to 500 Basic guidelines for the preparation of a technical work for the project report. This document is itself an example of the desired layout (inclusive of this abstract) and can be used as a template. The document contains information regarding desktop publishing format, type sizes, and typefaces. Style rules are provided that explain how to handle equations, units, figures, tables, abbreviations, and acronyms. Sections are also devoted to the preparation of acknowledgments, references, and authors' biographies. The abstract is limited to 500 words and cannot contain equations, figures, tables, or references. It should concisely state what was done, how it was done, principal results, and their significance.
+P142 [GS1] INTRODUCTION
+P143 [Body Double Space 0.5 First Line] <<Provide a brief overview of the current trends and situation around your project>>
+P144 [Body Double Space 0.5 First Line] Paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text paragraph text
+P145 [Bullets] Bulleted list items use the “Bullets” style from the styles pane.
+P146 [GS2] Problem Statement
+P147 [Body Double Space 0.5 First Line] << Provide a concise statement on the problem that currently exists and is affecting the organization/society/task.
+P149 [GS1] Background Research
+P150 [Body Double Space 0.5 First Line] <<Provide a detailed description of the literature research (at least 2 pages covering at least 7-10 papers) that you conducted around your project topic (make sure to cite the relevant sources in your text such as research papers/web articles/blogs) and what motivated you, after researching, to work on the project.
+P151 [GS2] Goals Objectives
+P152 [Body Double Space 0.5 First Line] << State, in quantifiable terms, if possible, the goals and objectives of the project. Goals may be related to product, process, quality, or teamwork. >>
+P153 [Normal] Example:
+P154 [Body Double Space 0.5 First Line] <<to insert caption for tables and figures, click on references on the top menu, under captions section à click insert caption à choose label as table>>
+P155 [Caption] Table 1: Goal and Objectives
+P157 [GS2] Literature Review & Project Feasibility
+P158 [Body Double Space 0.5 First Line] << Review of existing systems and feasibility of the proposed solution.>>
+P160 [GS1] METHODOLOGY
+P161 [GS2] Proposed System Overview
+P162 [Body Double Space 0.5 First Line] << Provide a concise statement on the purpose of the project; the problem or opportunity addressed. The explanation should include what you intended to do.  Vision – how will the customer’s world improve as a result of this project?  When appropriate, tie this into what is currently being considered or has just been completed at the organization
+P163 [Body Double Space 0.5 First Line] Example: This project aims to extract information about how users use the forms by analyzing the raw telemetry data. By using big data analysis and machine learning techniques we hope to develop predictions into what actions the user will do next. Using these insights, the Microsoft Dynamics AX engineering may be able to optimize the user experience and reduce the number of steps needed to perform desired actions or reach desired forms.>>
+P164 [GS2] Users and Roles
+P165 [Body Double Space 0.5 First Line] <<Describe the different types of users and their roles within the system.>>
+P166 [GS2] Detailed Workflow
+P167 [Body Double Space 0.5 First Line] << In this section, explain the step-by-step working of the project or system. Describe how the input is taken, what processes or algorithms are applied, and how the final output is produced. A clear sequence of operations, data flow, and interactions between components should be provided.>>
+P169 [GS2] Design Diagrams
+P170 [Body Double Space 0.5 First Line] <<In this present visual representations of your project design. This may include flowcharts, UML diagrams, block diagrams, data flow diagrams (DFD), or architecture diagrams.  Each diagram should be labeled properly and briefly explained to show how different components of the system connect and work together.>>
+P172 [GS3] Use-case Diagrams
+P173 [GS3] Class Diagrams
+P174 [GS3] ER Diagrams
+P175 [GS2] User Interface
+P176 [GS3] User Description and Mockup
+P177 [Body Double Space 0.5 First Line] <<Provide a description of the user interface and include mockups.>>
+P179 [GS2] System Implementation
+P180 [Body Double Space 0.5 First Line] << In this section, describe how the project/system is actually built. Explain the development environment, tools, frameworks, and technologies used, along with how the planned design is translated into a working system.>>
+P181 [GS3] Algorithms/ Pseudo Code
+P182 [Body Double Space 0.5 First Line] << Students should write the step-by-step logic of their system using algorithms or pseudo code. This helps in understanding the flow of the program without focusing on the syntax of a particular programming language. The algorithm or pseudo code must clearly describe the key processes and decision steps of the system.>>
+P184 [GS3] Source Code with Documentation
+P185 [Body Double Space 0.5 First Line] << Here, students must present the actual source code they developed. The code should be properly structured, indented, and include comments/documentation for clarity. Students should also explain important functions, classes, or modules so that others can easily understand and reuse the code. Also, insert the github link of your project repository. >>
+P187 [GS1] Conclusion
+P188 [GS2] Goals/ Vision
+P189 [Body Double Space 0.5 First Line] <<Revisit the initial goals and vision.>>
+P190 [GS2] Delivered Solution
+P191 [GS2] <<Describe the final, fully functional software product>>
+P192 [GS2] Remaining Work
+P193 [Body Double Space 0.5 First Line] <<Outline any remaining work or future scope for the project.>>
+P196 [GS1] REFERENCES
+P197 [Citation] <<All sources must be properly cited in this section. Tools like Mendeley can be used for automated citation and reference generation. You may download a tool (Mendeley: https://www.mendeley.com) for automated citation and generation of references>>
+P198 [Normal] 1. T. Dillon, C. Wu and E. Chang, “Cloud Computing: Issues and Challenges”, 24th IEEE International Conference on Advanced Information Networking and Applications, pp. 27-33, 2010.
+P199 [Normal] 2. H. Casanova, et al. Heuristic for scheduling parameters sweep applicationsin grid environments, in: Proceedings of the 9th Heterogeneous Computing Workshop, HCW, pp. 349–363. 2009.
+TABLE 0
+# | Goal or Objective
+1 | Make the system extensible – future updates like xxx can be done easily
+2 | Make the system easy to support – provide good documentation, configuration/build files, administrator’s manual
+3 | Make the system very easy to use – users would agree that minimal to no training is needed 
+4 | Build a prototype that demonstrates the user interface by xx/xx/xx - in order to get early feedback from the customer/users
+5 | Have fun working on the project

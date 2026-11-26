@@ -1,0 +1,15 @@
+Flask>=3.1,<4
+Flask-Cors>=6,<7
+Flask-SQLAlchemy>=3.1,<4
+PyMySQL>=1.1,<2
+cryptography>=44
+pypdf>=6,<8
+scikit-learn>=1.6,<2
+pandas>=2.2,<4
+numpy>=2,<3
+nltk>=3.9,<4
+joblib>=1.4,<2
+requests>=2.32,<3
+python-dotenv>=1,<2
+pytest>=8,<10
+matplotlib>=3.9,<4

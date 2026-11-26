@@ -1,0 +1,86 @@
+{
+  "input": "/Users/mohit/Downloads/Mini Project Report Template.docx",
+  "fonts_by_char_count": {
+    "Times New Roman": 450,
+    "Wingdings": 4
+  },
+  "direct_run_formatting_runs": 88,
+  "direct_paragraph_formatting_paragraphs": 70,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 66,
+      "text": "TABLE OF CONTENTS",
+      "style": "Normal"
+    },
+    {
+      "para_index": 203,
+      "text": "#",
+      "style": "text"
+    },
+    {
+      "para_index": 204,
+      "text": "Goal or Objective",
+      "style": "text"
+    }
+  ],
+  "examples": {
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 1,
+        "text": "PROJECT TITLE SHOULD BE IN UPPERCase LETTERS & TIMES NEW ROMAN ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "text": "BY",
+        "style": "Normal"
+      },
+      {
+        "para_index": 4,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 5,
+        "text": "",
+        "style": "Normal"
+      },
+      {
+        "para_index": 6,
+        "text": "STUDENT1 NAME (E23CSEXXXX)",
+        "style": "Normal"
+      }
+    ],
+    "direct_run_formatting": [
+      {
+        "para_index": 1,
+        "run_text": "PROJECT TITLE SHOULD BE IN ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 1,
+        "run_text": "UPPERCase",
+        "style": "Normal"
+      },
+      {
+        "para_index": 1,
+        "run_text": " LETTERS",
+        "style": "Normal"
+      },
+      {
+        "para_index": 1,
+        "run_text": " & ",
+        "style": "Normal"
+      },
+      {
+        "para_index": 1,
+        "run_text": "TIMES NEW ROMAN ",
+        "style": "Normal"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}
